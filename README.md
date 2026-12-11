@@ -5,6 +5,12 @@ I'm a **Robotics & AI Engineer** based in Madrid, passionate about building inte
 My work focuses on **Artificial Intelligence, Robotics, and Sensing Systems**, with a strong emphasis on **Reinforcement Learning (RL)**.
 
 
+---
+
+## 🌊 My GitHub Activity
+
+<img src="nagare/nagare.svg" width="100%" alt="My GitHub activity over the past year, drawn as an animated river" />
+
 ## 🚀 Current Work
 
 - 🧠 **Reinforcement Learning**  
